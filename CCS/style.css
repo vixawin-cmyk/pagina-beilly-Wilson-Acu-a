@@ -1,0 +1,179 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Estilo general */
+body {
+    background-color: #0f0f0f;
+    color: #f2f2f2;
+    line-height: 1.6;
+    text-align: center; /* Centrar todo el texto por defecto */
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #8e2de2, #4a00e0);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Secciones */
+section {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center; /* Centrar contenido de la sección */
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #c77dff;
+}
+
+section p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* Imagen de perfil */
+section img {
+    display: block;
+    margin: 25px auto; /* centrado */
+    max-width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(199, 125, 255, 0.4);
+}
+section img {
+    display: block;
+    margin: 25px auto;
+    max-width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(199, 125, 255, 0.4);
+    
+    /* Transición suave */
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+section img:hover {
+    transform: scale(1.1) rotate(2deg); /* Zoom + pequeña rotación */
+    box-shadow: 0 0 40px rgba(199, 125, 255, 0.7);
+}
+
+/* Listas */
+ul, ol {
+    display: inline-block; /* para que se centre la lista */
+    text-align: left; /* mantener los items alineados */
+    margin: 10px auto 0 auto; /* centrado horizontal */
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Tabla */
+table {
+    width: 80%;
+    margin: 20px auto; /* centrado horizontal */
+    border-collapse: collapse;
+    text-align: center; /* texto centrado en tabla */
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table thead {
+    background-color: #4a00e0;
+}
+
+table th,
+table td {
+    padding: 12px;
+}
+
+/* Links */
+a {
+    color: #c77dff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Formulario */
+form {
+    max-width: 500px;
+    margin: 20px auto; /* centrado horizontal */
+    text-align: left; /* mantener labels e inputs alineados */
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 8px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #8e2de2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form button:hover {
+    background-color: #4a00e0;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+
+    table {
+        width: 100%;
+    }
+}
